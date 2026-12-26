@@ -1,43 +1,29 @@
-# TruPet Web — demo responsive
+# TruPet Kitchen — Flutter E-Commerce Demo
 
-Prototipo web desarrollado con Flutter Web a partir de la aplicación Flutter original. Conserva el catálogo, filtros, detalle de producto, constructor de Pack x5, carrito, suscripción de demostración e historial/recompra.
+A responsive cross-platform e-commerce prototype built with **Flutter & Dart** for a natural freeze-dried pet treats brand. Focused on modern editorial UI patterns, smooth client-side state management, and practical shopping flows.
 
-## Requisitos
+> **Note:** This is an independent portfolio concept and demo project. Checkout and authentication flows are simulated locally with no real charges or external payment processing.
 
-- Flutter instalado y agregado al PATH.
-- Chrome o Edge para ejecutar en navegador.
+## Key Features
+- **Modern UI Architecture:** Asymmetric Bento Grid showcase, organic Gradient Mesh background, subtle Glassmorphism (`BackdropFilter`), soft Neumorphism accents, and scroll-linked Parallax hero imagery.
+- **Responsive Layout:** Adapts seamlessly across desktop web (Chrome) and mobile viewports.
+- **Interactive Catalog:** Filter products by pet category (All, Dogs, Cats), inspect detailed product pages, and toggle subscription pricing (**15% off**) with selectable delivery frequencies (30, 45, 60, 90 days).
+- **Custom Pack Builder:** Interactive `Pack x5` builder allowing users to mix and match their preferred proteins.
+- **Cart & Order Persistence:** Local storage via `shared_preferences` for cart items, past orders, and one-tap reordering.
+- **Demo Account Flow:** Local login/registration UI with form validation.
 
-## Ejecutar en local
+## Tech Stack
+- **Framework:** Flutter (Web & Mobile)
+- **Language:** Dart
+- **Local Persistence:** `shared_preferences`
+- **Typography & Assets:** Custom `Assistant` font family and local product photography.
 
-Desde la carpeta `trupet_demo`:
-
-```bash
-flutter pub get
-flutter run -d chrome
-```
-
-Para generar la versión web de producción:
-
-```bash
-flutter build web --release
-```
-
-Los archivos listos para publicar quedan en `build/web`.
-
-## Qué se adaptó para web
-
-- Navegación superior en pantallas grandes y navegación inferior en móviles.
-- Contenido centrado con ancho máximo para mejorar lectura en escritorio.
-- Catálogo adaptable: una, dos o tres columnas según el ancho disponible.
-- Acceso al carrito desde la barra superior en escritorio y móvil.
-- Metadatos y título del navegador con identidad TruPet.
-
-## Alcance y límites de esta demo
-
-- Los productos, reseñas y pedidos son datos de ejemplo del prototipo; no representan datos confirmados de TruPet ni de clientes reales.
-- El carrito y el historial se guardan localmente en el navegador/dispositivo mediante SharedPreferences.
-- El checkout es simulado: no procesa pagos ni crea pedidos en los sistemas de TruPet.
-- No hay autenticación, conexión a inventario, pasarela de pago ni integración con la tienda original.
-- Los íconos de mascotas son marcadores visuales; deben reemplazarse por fotografías oficiales de producto autorizadas antes de una presentación comercial final.
-
-Esta demo es una propuesta independiente de mejora y no está afiliada oficialmente a TruPet.
+## Project Structure
+```text
+lib/
+├── data/         # Mock product catalog
+├── models/       # Product, CartItem, and PastOrder models
+├── screens/      # Auth, Pack Builder, and Product Detail views
+├── services/     # Local storage service (SharedPreferences)
+├── widgets/      # Reusable UI components (Bento Grid, Glass, Mesh, Neu)
+└── main.dart     # App entry point and main storefront
